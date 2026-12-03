@@ -8,7 +8,10 @@
 ## 1. Established (Locked Canon & Confirmed Decisions)
 
 ### Canon Naming & World Identity
-- **Canon Rename:** **Myre → Lhyven** (short form: **Lhyv**). Full first name **Lhyven** is locked. Surname is still unresolved/under author debate (candidates: *Belphira Gemoris*, *Gamori*, *Gamorie*, *Gamorii*, *Gahmori*). Vera & Lhyven control a massive share of the wider city surrounding/swallowing Soma.
+- **Vera Cytry:** Western-devil / Goetic naming lineage (*Sitri → Cytry*).
+- **Lhyven (short: Lhyv):** Full first name **Lhyven** is locked (replaces *Myre*).
+  - **Working Surname Placeholder (Reversible):** **Lhyven Gamori** — selected to match *Vera Cytry*'s compact, Goetic-rooted phonetic symmetry (*Sitri → Cytry*, *Gremory → Gamori*). Alternative *Lhyven Belphira Gemoris* (plus *Gamorie / Gahmori*) preserved on file for later finalization.
+- **Territory:** Vera Cytry & Lhyven control a massive share of the wider city surrounding/swallowing Soma.
 - **Three-Tier Spatial Gradient:**
   1. **Wider City (Vera & Lhyven Territory):** Livelier, Sin-City / Vice-City / Vegas-energy sprawl where the lore-driven nightlife distortion is strongest.
   2. **Soma Proper:** Feels more like **Gotham**—heavier, moodier, and noticeably less lively than the wider city swallowing it, with rich urban night visuals and acoustics.
@@ -28,7 +31,7 @@
 
 ### Psychological & Narrative Core (Specialist Ownership Locked)
 - **The Core Delusion ("The Anti-Procrastination Blind Leap"):** Jonah usually procrastinates when stuck; when he breaks out of stalling, he makes a blind leap where only the first step looks logical—mistaking *not procrastinating* for *being right* (repeating Chapter 5's walk outside).
-- **Mind-Boxing & Body Adaptation:** Ira boxes his mind and keeps reassuring himself while Jonah is still physically adapting to Ira's low-reactivity body. **Specialist Boundary:** Do NOT force or pre-script how this sounds—hand this directly to the **Psychologist** to determine how Ira speaks to himself, his micro-responses, and his body language.
+- **Mind-Boxing & Body Adaptation:** Ira boxes his mind and keeps reassuring himself while Jonah is still physically adapting to Ira's low-reactivity body. **Specialist Boundary:** Hand directly to the **Psychologist** to determine how Ira speaks to himself, his micro-responses, and his body language.
 - **Predictive Breakdown:** One small, stiff win with Mrs. Noguchi, then predictive failure against playful, rough banter.
 - **Chapter 9 → 10 Handoff (Already in Ledger):** Errand sends Ira alone across districts (3–4 hour traversal, interacting with people along the way) toward the rural/hilly wooded edge → 4-year-old child's cat bolting into the woods → unwitting astral boundary crossing → stalking threats → house and purple void → collapse, tooth necklace snagging on his clothes, purple reflection leading into Chapter 10.
 
@@ -49,8 +52,8 @@
 
 ## 3. Unresolved Gaps & Next Specialist Lanes
 
-1. **Lhyven's Surname:** Still under author debate (*Belphira Gemoris*, *Gamori*, *Gamorie*, *Gamorii*, *Gahmori*).
-2. **Designer Lane (Next):** Visual base for the 4 café characters (Mrs. Noguchi, Ryoji, Kenta, Window Regular) + visual/architectural contrast across the three zones (livelier city seam vs. Gotham-like Soma vs. rural wooded outskirts). Image prompting comes *after* designs are locked.
-3. **Psychologist Lane (Parallel or Right After):** Determine exact internal speech habits (mind-boxing / self-reassurance), Jonah's ongoing physical adaptation to Ira's body, and behavioral cues for the anti-procrastination blind leap—without forcing clinical self-narration.
+1. **Lhyven's Final Surname:** Currently parked on working placeholder **Lhyven Gamori** (with *Belphira Gemoris* preserved for later review).
+2. **Designer Lane (ACTIVE NEXT):** Visual base for the 4 café characters (Mrs. Noguchi, Ryoji, Kenta, Window Regular) + visual/architectural contrast across the three spatial zones (livelier wider-city seam vs. Gotham-like Soma vs. rural wooded outskirts). Image prompting comes *after* designs are locked.
+3. **Psychologist Lane (NEXT AFTER/PARALLEL):** Determine exact internal speech habits (mind-boxing / self-reassurance), Jonah's ongoing physical adaptation to Ira's body, and behavioral cues for the anti-procrastination blind leap.
 4. **Researcher Lane (Strictly Scoped After Designer):** Concrete spatial distances, transit/walking times, and urban acoustics across the districts Designer establishes. No psychology, no character design, no prompting overrides.
 5. **Errand Lock:** Finalize the exact errand item/recipient once the spatial route is concrete.
