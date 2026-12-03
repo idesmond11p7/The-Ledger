@@ -8,9 +8,9 @@
 ## 1. Established (Locked Canon & Confirmed Decisions)
 
 ### Canon Naming & World Identity
-- **Canon Rename:** **Myre → Lhyv** (Vera & Lhyv control a massive share of the wider city surrounding/swallowing Soma).
+- **Canon Rename:** **Myre → Lhyven** (short form: **Lhyv**). Full first name **Lhyven** is locked. Surname is still unresolved/under author debate (candidates: *Belphira Gemoris*, *Gamori*, *Gamorie*, *Gamorii*, *Gahmori*). Vera & Lhyven control a massive share of the wider city surrounding/swallowing Soma.
 - **Three-Tier Spatial Gradient:**
-  1. **Wider City (Vera & Lhyv Territory):** Livelier, Sin-City / Vice-City / Vegas-energy sprawl where the lore-driven nightlife distortion is strongest.
+  1. **Wider City (Vera & Lhyven Territory):** Livelier, Sin-City / Vice-City / Vegas-energy sprawl where the lore-driven nightlife distortion is strongest.
   2. **Soma Proper:** Feels more like **Gotham**—heavier, moodier, and noticeably less lively than the wider city swallowing it, with rich urban night visuals and acoustics.
   3. **Rural Outskirts → Hilly Wooded Edge / Forest:** Quieter, sparse rural edge where the city distortion fades out and Chapter 9's cat-bolt / astral boundary crossing happens.
 - **Diegetic "Fanservice" Rule (Lore-Power Mechanic):**
@@ -49,7 +49,8 @@
 
 ## 3. Unresolved Gaps & Next Specialist Lanes
 
-1. **Designer Lane (Next):** Visual base for the 4 café characters (Mrs. Noguchi, Ryoji, Kenta, Window Regular) + visual/architectural contrast across the three tiers (livelier city seam vs. Gotham-like Soma vs. rural wooded outskirts). Image prompting comes *after* designs are locked.
-2. **Psychologist Lane (Parallel or Right After):** Determine exact internal speech habits (mind-boxing / self-reassurance), Jonah's ongoing physical adaptation to Ira's body, and behavioral cues for the anti-procrastination blind leap—without forcing clinical self-narration.
-3. **Researcher Lane (Strictly Scoped After Designer):** Concrete spatial distances, transit/walking times, and urban acoustics across the districts Designer establishes. No psychology, no character design, no prompting overrides.
-4. **Errand Lock:** Finalize the exact errand item/recipient once the spatial route is concrete.
+1. **Lhyven's Surname:** Still under author debate (*Belphira Gemoris*, *Gamori*, *Gamorie*, *Gamorii*, *Gahmori*).
+2. **Designer Lane (Next):** Visual base for the 4 café characters (Mrs. Noguchi, Ryoji, Kenta, Window Regular) + visual/architectural contrast across the three zones (livelier city seam vs. Gotham-like Soma vs. rural wooded outskirts). Image prompting comes *after* designs are locked.
+3. **Psychologist Lane (Parallel or Right After):** Determine exact internal speech habits (mind-boxing / self-reassurance), Jonah's ongoing physical adaptation to Ira's body, and behavioral cues for the anti-procrastination blind leap—without forcing clinical self-narration.
+4. **Researcher Lane (Strictly Scoped After Designer):** Concrete spatial distances, transit/walking times, and urban acoustics across the districts Designer establishes. No psychology, no character design, no prompting overrides.
+5. **Errand Lock:** Finalize the exact errand item/recipient once the spatial route is concrete.
