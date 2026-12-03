@@ -4,8 +4,8 @@
   "title": "Chapter 8 Compilation — Component 1: Granular Scheme of Events & Narrative Purpose",
   "type": "supporting_doc",
   "createdAt": "2026-12-03T16:00:00+01:00",
-  "updatedAt": "2026-12-03T16:00:00+01:00",
-  "status": "draft-component",
+  "updatedAt": "2026-12-03T16:26:00+01:00",
+  "status": "locked-component",
   "tags": [
     "chapter-8",
     "compilation",
@@ -14,7 +14,7 @@
     "narrative-purpose",
     "foreverworlds"
   ],
-  "source": "Staged Compilation Component 1 built from locked Ch 7 seam and Designer, Psychologist, and Researcher receipts.",
+  "source": "Staged Compilation Component 1 built from locked Ch 7 seam and Designer, Psychologist, and Researcher receipts; Scene 3 comedic-cringe false win integrated.",
   "relatedDocIds": [
     "chapter_07_the_examination",
     "chapter_08_payload_assembly_blueprint_v1",
@@ -42,7 +42,7 @@
 
 - **Exact Pick-Up:** Direct continuation of Chapter 7's closing state. Third-floor 6-tatami apartment, bare overhead kitchen light burning, dented aluminum kettle reaching a boil on the gas burner, blue `1044` exam placard resting on top of the brown transfer envelope. Nothing required of Ira until Friday morning's results.
 - **Granular Event Chain:**
-  1. The kettle whistles/boils; Ira shuts off the gas and pours hot water into a mug, then sets it down and never drinks it.
+  1. The kettle boils; Ira shuts off the gas and pours hot water into a mug, then sets it down and never drinks it.
   2. He looks over the `1044` placard, the brown transfer dossier (clean administrative paperwork, zero personal letters), and the silent phone. The exam's six-hour rail is gone; the room's silence threatens to drop him straight back into his old Earth stalling loop.
   3. **Anti-Procrastination Blind Leap (Firing A):** The instant *"just step out for twenty minutes, see what's open, learn the streets before Friday"* hits, he abruptly cuts off his half-finished routine—leaving the cooling mug untouched and the kitchen light burning—so hesitation cannot talk him back into sitting down.
   4. **Tidy Decoy Rituals vs. Self-Neglect:** He checks his keys and folds his local paper map neatly into his pocket (treating small orderly habits as proof the walk is "planned"), then steps straight out into 3–4°C night air without buttoning his oversized charcoal duffel coat.
@@ -60,15 +60,15 @@
 
 ---
 
-## Scene 3 — Mrs. Noguchi's Kissaten & The False Win (~6:25 – 6:50 PM)
+## Scene 3 — Mrs. Noguchi's Kissaten & The Comedic-Cringe False Win (~6:25 – 6:50 PM)
 
 - **Room State:** Dim, warm, low-ceilinged dark wood and worn burgundy vinyl booths. **Mrs. Noguchi** (late 50s, tight salt-and-pepper bun, pushed-up sweater sleeves, heavy dark indigo canvas apron, half-frame glasses on a cord) stands square behind the counter near a folded damp rag and glass coffee siphon. Near the steamed front window sits the **Window Regular** (late 50s–60s, dark wool commuter overcoat, folded evening paper, cooling demitasse, Mild Seven pack, slow thread of smoke).
 - **Granular Event Chain:**
   1. Ira slides into a corner booth and stalls over the short menu—choosing implies wanting something, and he cannot bring himself to care.
-  2. To break the stall, he pulls his exam-room habit into live space: reading ahead and delivering a stiff, overly formal coffee-and-toast order before Mrs. Noguchi can prompt him.
-  3. **Body/Mind Mismatch (First Read):** Jonah tries to look harmless and polite; Ira's low-reactivity body delivers a flat, steady voice and an unblinking face with no nervous smile. Mrs. Noguchi reads this simply as a quiet, well-mannered teenager, gives a brief unimpressed nod, brings the coffee and toast, and leaves him alone.
-  4. **The False Win:** Settling over the warm cup while the Window Regular turns a page behind his smoke, Jonah quietly banks this as proof that keeping his voice flat and staying a step ahead works.
-- **Narrative Purpose:** Establish a believable, grounded baseline of social competence—just enough fragile confidence to shatter in Scene 4.
+  2. **The Over-Rehearsed Preemption (Realistic Cringe Comedy):** Determined not to sound like a clueless foreigner or an awkward kid, Jonah mentally rehearses a smooth, adult-regular kissaten order. The moment Mrs. Noguchi walks over just to set down his water glass and damp towel—before she has even opened her mouth or reached for her order pad—Ira jumps the gun half a beat early and fires off a weirdly intense, overly formal salaryman-style order (*"Hot blend. Black. Thick toast, please—no sugar"*) in his dead-flat voice, locking level unblinking eye contact as if closing a business deal.
+  3. **The Deadpan Beat:** Mrs. Noguchi pauses for a fraction of a second with the glass still in her hand, looks at him over the rim of her half-frame glasses with zero readable reaction, gives a flat, completely unimpressed *"Hai,"* and walks back to the counter.
+  4. **The Cringe Takeaway (False Win):** The reader immediately feels the secondhand chuckle—Mrs. Noguchi clearly just filed him under *"strange, intense kid"* and moved on—yet Jonah sits back in the booth feeling a quiet, slightly embarrassing swell of pride (*Clean. Didn't stutter. Handled it like a local*). When the coffee and toast arrive without friction, he banks this as solid proof that staying a step ahead works.
+- **Narrative Purpose:** Humanize Jonah with a grounded, relatable 17-year-old chuckle moment, establish a fragile (and slightly delusional) confidence boost, and set up the comedic/tonal contrast right before Scene 4 shatters it.
 
 ---
 
