@@ -4,8 +4,8 @@
   "title": "Chapter 8 Compilation — Component 2: Spatial Physics, Light & Night Acoustics",
   "type": "supporting_doc",
   "createdAt": "2026-12-03T16:26:00+01:00",
-  "updatedAt": "2026-12-03T16:28:00+01:00",
-  "status": "draft-component",
+  "updatedAt": "2026-12-03T19:25:00+01:00",
+  "status": "locked-component",
   "tags": [
     "chapter-8",
     "compilation",
@@ -15,7 +15,7 @@
     "atmosphere",
     "foreverworlds"
   ],
-  "source": "Staged Compilation Component 2 distilled in plain English from Designer visual base and Researcher night acoustics (zero engine jargon or optical equations).",
+  "source": "Staged Compilation Component 2 distilled in plain English from Designer visual base and Researcher night acoustics (zero engine jargon or optical equations); locked with Ira's forest-green hair correction.",
   "relatedDocIds": [
     "chapter_08_component_1_event_scheme_v1",
     "chapter_08_payload_assembly_blueprint_v1"
@@ -49,7 +49,7 @@
 
 - **Physical Layout & Distances:** Narrow two-lane commuter streets with no sidewalks—only scuffed white paint lines separating walkers from slow passing cars. Stained concrete apartment blocks and two-story neighborhood shops wall both sides in tightly; dense concrete utility poles carry tangled overhead wires that slice the dark sky. By 6:30–7:15 PM, most family shops have pulled down corrugated steel shutters.
 - **Light, Wet Surfaces & Color Shift:**
-  - Uneven orange streetlights wash the damp asphalt and concrete walls, flattening cool colors so parked cars look dark and Ira's dark-green hair reads nearly black.
+  - Uneven orange streetlights wash the damp asphalt and concrete walls, flattening cool colors so parked cars look dark and Ira's forest-green hair drops deep and near-black under amber streetlamps while holding a clearer forest-green edge under cooler shop or vending-machine light.
   - Damp road surfaces stretch streetlight glare and passing red taillights into long broken ribbons along the blacktop.
   - Lone beverage vending machines tucked into shuttered doorways throw sharp, sterile white-blue pools across the wet concrete—isolated bright boxes in dark lanes.
   - One bright neighborhood convenience store glows harshly down the main corner (passed without entering).
