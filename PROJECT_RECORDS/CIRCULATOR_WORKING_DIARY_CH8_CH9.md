@@ -21,16 +21,17 @@
 
 ---
 
-## 2. Chapter 8 Production Status — COMPLETE (Audited & Assembled)
+## 2. Chapter 8 Production Status — LOCKED & PROMOTED
 
 - [x] **Components 1–4:** All verified against Chapters 6–7 and locked in `The-Ledger`.
-- [x] **Pass 1 (Scenes 1–3):** Passed audit.
-- [x] **Pass 2 (Scenes 4–5):** Passed audit (organic "Noguchi-san" reveal, non-omniscient vinyl pouch clink, canvas parka, stupid errand, clean trims).
-- [x] **Full Chapter 8 Assembled in `The-Ledger` (Non-Destructive):** `ledger/records/chapter/chapter_08_redraft_20261204_v1.md` (with restored `*1044*`, `*kan-kan-kan*`, `*clack*`, and `***` breaks). Older `chapter_08_the_architecture_of_waiting.md` preserved untouched pending author promotion/title decision.
+- [x] **Pass 1 (Scenes 1–3) & Pass 2 (Scenes 4–5):** Both passed editorial audit.
+- [x] **Canonical Chapter 8 Record (Locked):** `ledger/records/chapter/chapter_08_redraft_20261204_v1.md` promoted as the active canonical Chapter 8 text (older Oct 24 dump `chapter_08_the_architecture_of_waiting.md` preserved untouched as historical provenance).
+- [x] **UI Promotion Prompt Issued:** Handed to Writer to sync the locked Dec 4 text into `The-Writer` workstation UI (`data/chapter_08_the_architecture_of_waiting.md` and `data/ledger-chapters.json`), replacing the stale earlier draft.
 
 ---
 
-## 3. Next Phase — Chapter 9 Bridge (Ready When Author Signals)
+## 3. Publishing & Chapter 9 Plan (Starting Tomorrow)
 
+- **Platform Publishing Strategy (Trending Protection):** Do NOT silently swap Chapter 8 on Scribble Hub / live reading platforms alone (edits don't trigger Latest Updates / Trending bumps). Instead, silently swap Chapter 8 in the backend right before publishing **Chapter 9** as a brand-new chapter release, with a 2-line Author's Note at the top of Chapter 9 flagging the rewritten Chapter 8 bridge.
 - **Exact Ch 8 → Ch 9 Seam:** ~7:15 PM, Ira stepping onto the wider main road under orange lamps, headlights smearing across wet asphalt, turning toward the heavy concrete bulk of the elevated overpass ahead with Ryoji's zippered key pouch and folded napkin (*past the overpass, right at the rice shop, over the canal bridge, third gate on the left, big red mailbox*).
-- **Banked Ch 9 Assets Already Complete in Diary:** Zone 2 wider-city seam (viaduct thumps, wet four-lane hiss, equal-opportunity sloppy/mindless nightlife boldness in freezing air) + 2005 shuttered-landmark / non-sequential lot-number wrong turn + Zone 3 canal-bridge acoustic drop, cedar vs. bamboo slopes, and ~8:45–8:55 PM arrival into the cat-bolt / astral boundary sequence.
+- **Banked Ch 9 Assets Already Complete:** Zone 2 wider-city seam (viaduct thumps, wet four-lane hiss, equal-opportunity sloppy/mindless nightlife boldness in freezing air) + 2005 shuttered-landmark / non-sequential lot-number wrong turn + Zone 3 canal-bridge acoustic drop, cedar vs. bamboo slopes, and ~8:45–8:55 PM arrival into the cat-bolt / astral boundary sequence.
