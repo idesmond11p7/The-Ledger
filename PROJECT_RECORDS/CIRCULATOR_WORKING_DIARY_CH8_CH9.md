@@ -24,14 +24,15 @@
 ## 2. Chapter 8 Production Status — LOCKED & PROMOTED
 
 - [x] **Components 1–4:** All verified against Chapters 6–7 and locked in `The-Ledger`.
-- [x] **Pass 1 (Scenes 1–3) & Pass 2 (Scenes 4–5):** Both passed editorial audit.
+- [x] **Pass 1 (Scenes 1–3) & Pass 2 (Scenes 4–5):** Both passed editorial audit (~3,330 words total).
 - [x] **Canonical Chapter 8 Record (Locked):** `ledger/records/chapter/chapter_08_redraft_20261204_v1.md` promoted as the active canonical Chapter 8 text (older Oct 24 dump `chapter_08_the_architecture_of_waiting.md` preserved untouched as historical provenance).
-- [x] **UI Promotion Prompt Issued:** Handed to Writer to sync the locked Dec 4 text into `The-Writer` workstation UI (`data/chapter_08_the_architecture_of_waiting.md` and `data/ledger-chapters.json`), replacing the stale earlier draft.
+- [ ] **UI Promotion Pending Verification:** Sync prompt issued to Writer to replace stale Nov 30 Chapter 8 text in `The-Writer` (`data/chapter_08_the_architecture_of_waiting.md` and `data/ledger-chapters.json`).
 
 ---
 
-## 3. Publishing & Chapter 9 Plan (Starting Tomorrow)
+## 3. Publishing Strategy, Chapter 9 Plan & Post-Ch 9 Lorekeeper Break
 
-- **Platform Publishing Strategy (Trending Protection):** Do NOT silently swap Chapter 8 on Scribble Hub / live reading platforms alone (edits don't trigger Latest Updates / Trending bumps). Instead, silently swap Chapter 8 in the backend right before publishing **Chapter 9** as a brand-new chapter release, with a 2-line Author's Note at the top of Chapter 9 flagging the rewritten Chapter 8 bridge.
+- **Platform Publishing Strategy (Updated Dec 4 — Supersedes Silent Swap):** Delete the old Chapter 8 and all legacy apology/rewrite chapters to clear the Table of Contents and signal a clean exit from the DxD re-identity phase. Publish the new canonical Chapter 8 fresh using Pre-/Post-Chapter Author's Notes (intentionally bubbly author persona, "out of the woods" milestone, subtle cosmology/long-haul commitment, comment/like encouragement—no standalone announcement chapter), followed by **Chapter 9** tomorrow for back-to-back updates.
 - **Exact Ch 8 → Ch 9 Seam:** ~7:15 PM, Ira stepping onto the wider main road under orange lamps, headlights smearing across wet asphalt, turning toward the heavy concrete bulk of the elevated overpass ahead with Ryoji's zippered key pouch and folded napkin (*past the overpass, right at the rice shop, over the canal bridge, third gate on the left, big red mailbox*).
 - **Banked Ch 9 Assets Already Complete:** Zone 2 wider-city seam (viaduct thumps, wet four-lane hiss, equal-opportunity sloppy/mindless nightlife boldness in freezing air) + 2005 shuttered-landmark / non-sequential lot-number wrong turn + Zone 3 canal-bridge acoustic drop, cedar vs. bamboo slopes, and ~8:45–8:55 PM arrival into the cat-bolt / astral boundary sequence.
+- **Scheduled Post-Chapter 9 Phase — `The-Lorekeeper` Fix & Stabilization Break (Locked Dec 4):** Immediately after Chapter 9 is completed and released, take a deliberate short break from chapter drafting to work on **`idesmond11p7/The-Lorekeeper`**, fixing and locking the underlying lore/cosmology architecture so the story can move smoothly forward without further stalls or structural detours.
