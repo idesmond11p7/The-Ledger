@@ -4,7 +4,7 @@
   "title": "Chapter 8 Compilation — Component 3: Character Body Language, Example Dialogue & Actual Dialogue",
   "type": "supporting_doc",
   "createdAt": "2026-12-03T19:25:00+01:00",
-  "updatedAt": "2026-12-03T19:25:00+01:00",
+  "updatedAt": "2026-12-04T16:55:00+01:00",
   "status": "locked-component",
   "tags": [
     "chapter-8",
@@ -14,11 +14,12 @@
     "dialogue",
     "foreverworlds"
   ],
-  "source": "Staged Compilation Component 3 approved by author; grounded in Designer physical bases and Psychologist desynchrony/mind-boxing receipts.",
+  "source": "Staged Compilation Component 3 verified against Ch 6-7 canon (16yo Ira, soft/light/clear voice, 17-to-16 frame lag).",
   "relatedDocIds": [
+    "chapter_06_the_mechanics_of_morning",
+    "chapter_07_the_examination",
     "chapter_08_component_1_event_scheme_v1",
-    "chapter_08_component_2_spatial_and_acoustics_v1",
-    "chapter_08_payload_assembly_blueprint_v1"
+    "chapter_08_component_2_spatial_and_acoustics_v1"
   ],
   "metadata": {
     "chapterNumber": 8,
@@ -46,9 +47,9 @@
 - **Kenta (Inert Mass & Quiet Friction):**
   - *Body language:* Rounded shoulders taking up two-thirds of his side of the booth, heavy canvas parka half-zipped, low charcoal knit beanie throwing a constant shadow across his eyes. Thick hands resting flat on his thighs or wrapped lazily around his water glass. Zero fidgeting.
   - *Speech:* Blunt, low-energy half-sentences aimed mostly at Ryoji, never at Ira directly—yet his sheer physical weight in the tight aisle makes standing up to leave feel like starting a confrontation.
-- **Ira / Jonah (The Mind-Body Split):**
-  - *Body language:* Un-flinching hands (sets the porcelain cup down with zero clink), level shoulders, steady breathing, and the **17-to-15 frame lag**—tiny half-second pauses as Jonah recalibrates reach and posture in a smaller body. When he tries to force a harmless, apologetic smile, his face barely lifts—producing at most a flat, dry pull at one corner of his mouth.
-  - *Speech:* Intended as polite, quiet, or apologetic; comes out low, even, and clipped with zero nervous upward lilt.
+- **Ira / Jonah (The Mind-Body Split — Verified Against Ch 6 Canon):**
+  - *Body language:* Slender **16-year-old** frame with un-flinching hands (sets the porcelain cup down with zero clink), level shoulders, steady breathing, and the **17-to-16 frame lag**—tiny half-second pauses as Jonah recalibrates reach and posture inside Ira's calmer, lighter body. When he tries to force a harmless, apologetic smile, his face barely lifts—producing at most a flat, dry pull at one corner of his mouth.
+  - *Speech (Canon Voice):* **Soft, light, pitched high in the chest cavity, clear as a bell** (Chapter 6). Intended by Jonah as polite, quiet, or apologetic; because Ira's throat never tightens with nerves, the light clear voice drops out completely even, un-trembling, and clipped—zero nervous upward lilt, making the deadpan contrast with Ryoji's loud rough banter even sharper.
 
 ---
 
@@ -57,7 +58,7 @@
 ### Exchange A — Scene 3: The Cringe False Win (Mrs. Noguchi & Ira)
 *Mrs. Noguchi sets down the water glass and damp towel. Before she even reaches for her order pad or speaks, Ira jumps in half a beat too early, holding unblinking eye contact.*
 
-> **Ira:** "Hot blend. Black. Thick toast, please—no sugar."  
+> **Ira:** "Hot blend. Black. Thick toast, please—no sugar." *(clear, light, completely flat)*  
 > *(Half-second pause. Mrs. Noguchi doesn't blink. Looks at him over her half-frames, hand still on the glass.)*  
 > **Mrs. Noguchi:** "Hai."  
 > *(She turns back to the siphon. Jonah leans back, privately pleased: Clean. Didn't stutter. Handled it like a local.)*
@@ -66,7 +67,7 @@
 *Ryoji spots the oversized charcoal coat and the untouched black coffee, leaning halfway across the narrow table.*
 
 > **Ryoji:** "Whoa—heavy coat for a kid. You waiting on a client or just really hate the weather?"  
-> *(Jonah scrambles for a harmless brush-off. Half-second lag before his head turns up; his voice drops out completely flat.)*  
+> *(Jonah scrambles for a harmless brush-off. Half-second lag before his head turns up; his light, clear voice lands completely flat.)*  
 > **Ira:** "Just walking."  
 > **Ryoji:** *(snaps his flip phone shut, grinning)* "Just walking, he says. Drinking black coffee in a dark corner like a retired detective. You even old enough to stay out past seven?"  
 > **Kenta:** *(without looking up from his glass, voice low and bored)* "Drop it, Ryoji. You're already an hour late."  
@@ -84,6 +85,6 @@
 
 ## 3. Hard Dialogue Guardrails (Zero AI LARP)
 
-- **No mirror-writing:** Ryoji never analyzes Ira's psychology aloud (*"You didn't even blink," "You've got nerves of steel"*). He reacts strictly to what he sees on the surface—treating Ira's flat silence as dry deadpan humor or useful reliability.
+- **No mirror-writing:** Ryoji never analyzes Ira's psychology aloud ("You didn't even blink," "You've got nerves of steel"). He reacts strictly to what he sees on the surface—treating Ira's flat stillness and bell-clear deadpan as dry humor or useful reliability.
 - **No cartoon intimidation:** Kenta never threatens Ira or glares dramatically; his weight and silence do the work naturally.
-- **No clinical self-talk:** Jonah's internal reactions stay short, dry, and seventeen (*Just loud local guys. Finish the cup. Don't make it weird.*).
+- **No clinical self-talk:** Jonah's internal reactions stay short, dry, and seventeen (Just loud local guys. Finish the cup. Don't make it weird).
