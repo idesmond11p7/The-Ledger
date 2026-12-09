@@ -1,6 +1,6 @@
 # Circulator Working Diary — Chapter 8 & Chapter 9 Bridge
 
-**Last Updated:** 2026-12-04  
+**Last Updated:** 2026-12-09  
 **Purpose:** Persistent working memory and operational index for Circulator. Keeps established canon separate from proposals and open gaps so nothing gets forgotten, silently guessed, or overwritten. Plain English only.
 
 ---
@@ -32,7 +32,21 @@
 
 ## 3. Publishing Strategy, Chapter 9 Plan & Post-Ch 9 Lorekeeper Break
 
-- **Platform Publishing Strategy (Updated Dec 4 — Supersedes Silent Swap):** Delete the old Chapter 8 and all legacy apology/rewrite chapters to clear the Table of Contents and signal a clean exit from the DxD re-identity phase. Publish the new canonical Chapter 8 fresh using Pre-/Post-Chapter Author's Notes (intentionally bubbly author persona, "out of the woods" milestone, subtle cosmology/long-haul commitment, comment/like encouragement—no standalone announcement chapter), followed by **Chapter 9** tomorrow for back-to-back updates.
+- **Platform Publishing Strategy (Updated Dec 4 — Supersedes Silent Swap):** Delete the old Chapter 8 and all legacy apology/rewrite chapters to clear the Table of Contents and signal a clean exit from the DxD re-identity phase. Publish the new canonical Chapter 8 fresh using Pre-/Post-Chapter Author's Notes (intentionally bubbly author persona, "out of the woods" milestone, subtle cosmology/long-haul commitment, comment/like encouragement—no standalone announcement chapter), followed by **Chapter 9** for back-to-back updates.
 - **Exact Ch 8 → Ch 9 Seam:** ~7:15 PM, Ira stepping onto the wider main road under orange lamps, headlights smearing across wet asphalt, turning toward the heavy concrete bulk of the elevated overpass ahead with Ryoji's zippered key pouch and folded napkin (*past the overpass, right at the rice shop, over the canal bridge, third gate on the left, big red mailbox*).
 - **Banked Ch 9 Assets Already Complete:** Zone 2 wider-city seam (viaduct thumps, wet four-lane hiss, equal-opportunity sloppy/mindless nightlife boldness in freezing air) + 2005 shuttered-landmark / non-sequential lot-number wrong turn + Zone 3 canal-bridge acoustic drop, cedar vs. bamboo slopes, and ~8:45–8:55 PM arrival into the cat-bolt / astral boundary sequence.
-- **Scheduled Post-Chapter 9 Phase — `The-Lorekeeper` Fix & Stabilization Break (Locked Dec 4):** Immediately after Chapter 9 is completed and released, take a deliberate short break from chapter drafting to work on **`idesmond11p7/The-Lorekeeper`**, fixing and locking the underlying lore/cosmology architecture so the story can move smoothly forward without further stalls or structural detours.
+- **Retcon Quarantine (Verified Dec 9):** Stale Nov 8–30 Chapter 9 handoffs (`chapter_09_current_published_material_20261108.md`, `chapter_09_causal_handoff_rules_20261111.md`, `chapter_09_spatial_simulation_and_errand_v1.md`, and the Nov 30 `chapter_08_retcon_supersession_and_ch9_handoff.md` which still had 8:05 PM / walking out with Youth 1 & 2 / dead phone) are quarantined—do NOT reactivate daytime/Kenji/Mizuno Timber/Kuoh/dead-phone elements.
+- **Scheduled Post-Chapter 9 Phase — `The-Lorekeeper` Refactor & Workflow Upgrade (Updated Dec 9):** Immediately after Chapter 9 ships, pause drafting to: (1) refactor and stabilize **`idesmond11p7/The-Lorekeeper`** and design the Ur-Verse power system, (2) tighten the MD planning/peer-review workflow and chapter schedule, and (3) plan **Chapter 10** cleanly from scratch with strict probabilistic causality (retconning rushed legacy events).
+
+---
+
+## 4. Locked Dec 9 — Prose Engine & Ur-Verse Aesthetic / Chapter 9 Tonal Direction
+
+- **Active Prose Engine (Locked):** `ledger/records/supporting_doc/technique_pack_wraytracing_v2.md` (**v2.3** — bare-noun baseline, one action-bound optical bounce, 2-note olfactory ceiling with white-space adaptation, live spacing/typography, plus the **Sentence-Level Traction** anti-skimming addendum and chapter-scale voltage guard). Writer calibration passed.
+- **Series-Level Tonal Identity (Ur-Verse):** A compromise between ***Jumanji / The Mummy*** (tactile, unexplained, mysterious fantasy—refusing to over-explain) and ***Fate*** (grand, serious physical weight and dramatic flair—without clinical mage-politics or academic lectures). Because the Ur-Verse is vast, eccentric, and scales to boundless top tiers with no single rigid rulebook, the series can deliberately shift tonal gears across arcs and scenes.
+- **Chapter 9 Tonal Arc (Locked):**
+  - **Opening through Woods Traversal:** ***The Parallel* + *Jumanji*** blend—strict probabilistic logic (zero coincidence soup), realistic tree spacing, ground-level survival by wit, and unexplained tactile weirdness.
+  - **End-of-Chapter Shift:** Pivot toward ***Fate*-level grand mythic weight and dramatic flair** when the light manipulation / purple manifestation arrives.
+- **Supernatural Materiality Lock (Crucial Visual Rule):** Power/supernatural manifestations in the Ur-Verse are **NOT generic glowing neon energy**. Render the purple phenomenon as **physically realistic—semi-liquid, semi-structured**, with genuine tactile weight and strangeness.
+- **Phone / Time / Clock Manipulation:** Delegated to Circulator for Chapter 9 execution.
+- **Next Operational Step (When User Returns Rested):** Run a tightly leashed, non-clinical visual/color-enhancement pass with **Designer** (strictly stylized color contrast + semi-liquid/semi-structured materiality, zero clinical over-explaining), lock the probabilistic Chapter 9 scene architecture, and draft Chapter 9 on W-Raytracing v2.3.
