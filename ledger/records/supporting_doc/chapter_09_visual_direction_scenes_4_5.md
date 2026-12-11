@@ -1,20 +1,20 @@
 ---LEDGER_META_START---
 {
   "id": "chapter_09_visual_direction_scenes_4_5",
-  "title": "Chapter 9 Visual & Color Direction — Scenes 4–5 (Realm-Scale Atmospheric Shift — Dark Aether / Void-Sky Reference)",
+  "title": "Chapter 9 Visual & Color Direction — Scenes 4–5 (Locked 3D AAA Game-Grade Base + Selective 2D Seep)",
   "type": "supporting_doc",
   "createdAt": "2026-12-11T14:49:00+01:00",
-  "updatedAt": "2026-12-11T15:10:00+01:00",
-  "status": "approved-for-pass-2",
+  "updatedAt": "2026-12-11T16:45:00+01:00",
+  "status": "locked-medium-standard",
   "tags": [
     "chapter-09",
     "visual-direction",
-    "color-manipulation",
+    "3d-aaa-key-art",
+    "selective-2d-seep",
     "realm-shift",
-    "void-sky",
     "w-raytracing-v2"
   ],
-  "source": "Corrected directly from user reference frames (Dec 11, 2026 — Black Ops 7 Zombies / MWIII Dark Aether realm-atmosphere references), superseding the mistaken literal 'floating tar blob' Beat 3 from the earlier Designer pass.",
+  "source": "Locked by author (Dec 11, 2026) against Call of Duty: Black Ops 7 Zombies / Treyarch promotional key-art references after rejecting Designer's 2D comic-outline, literal cloud-skull, and live-action cosplay outputs.",
   "relatedDocIds": [
     "technique_pack_wraytracing_v2",
     "chapter_09_parking_and_retcon_quarantine_20261209",
@@ -28,37 +28,27 @@
 ---LEDGER_META_END---
 # VISUAL & COLOR DIRECTION — CHAPTER 9 (SCENES 4–5)
 
-**Core Visual Principle (Corrected):** The purple/violet is **NOT** a floating object or tar blob sitting inside a normal room. It is **realm-scale atmosphere, sky, clouds, and ambient light** signifying that Ira has crossed into a different realm—gritty, realistic physical surfaces (wet cedars, rotting timber, dirt, rusted iron) bathed in towering indigo-violet storm clouds, cold purple-blue rim light, and low rolling haze (Dark Aether / Black Ops Zombies realm-shift aesthetic).
+## LOCKED MEDIUM STANDARD (NON-NEGOTIABLE)
+- **Base Medium:** **3D AAA Game-Grade Cinematic Key Art** (Unreal Engine 5 / AAA promotional marketing render quality: sculpted 3D characters and architecture, weathered PBR materials, volumetric clouds and atmospheric scattering, physical rim lighting, depth of field, and airborne particle debris).
+- **Hard Bans:**
+  - **NO flat 2D comic/anime/visual-novel linework** or uniform black outlines wrapped around props and rooms.
+  - **NO live-action photography / cosplay look.**
+  - **NO literal floating purple goo/slime props.**
+  - **NO literal cartoon skulls or glowing eyes stamped into storm clouds.**
+- **Selective 2D / Graphic Seep (Exaggeration Only):** Subtle 2D graphic ink/brush accents or high-contrast stylized light smears may bleed in strictly at peak supernatural pressure points to exaggerate realm distortion—never replacing the 3D AAA render underneath.
 
 ---
 
-## 1. THE BOUNDARY SHIFT (CEDAR SLOPE — REALM-SCALE SKY & LIGHT)
-- **Atmosphere & Color Shift:** Normal 2005 night has flat, dim, sodium-washed city haze overhead. Across the boundary, the entire sky and ambient light change: towering, heavy **indigo and deep-violet cloud banks** churn above the dark cedar silhouettes, pouring cold purple-blue light down through the canopy while thin ground mist clings to the roots.
-- **Writer Anchors (Drop-In):**
-  - *The Illusion:* At first, Ira only registers that the woods got weirdly bright and quiet—like his eyes finally adjusted to moonlight.
-  - *The Snap:* Then he looks up through the gaps in the cedar tops and sees the sky itself is wrong: no stars, no Kanagawa orange cloud-glare, just bruised indigo clouds coiled low over the trees, washing every wet branch and trunk edge in cold violet light.
-
-## 2. THE WOODS & STALKING (3D SPACE IN THE HAZE)
-- **Spatial Dread:** Tall, evenly spaced cedars stand like dark silhouettes against the backlit indigo-purple sky and low drifting mist. Because the air behind the trunks holds a faint violet-blue haze, depth reads clearly—which makes anything moving between the trees unmistakably solid and huge.
-- **Writer Anchors (Drop-In):**
-  - *Light Occlusion (No Monster Shown):* Four trees over, the violet-lit haze between two cedar trunks silently **blacks out** for half a beat—a solid mass crossing the pale gap and swallowing the rim light off the bark as it paces him.
-  - *Ground-Level Presence:* Low mist curls around the wet roots and shifts where no wind is blowing, keeping the predator grounded, physical, and territorial.
-
-## 3. THE UPSTAIRS VOID (LEANING HOUSE — THE PLACE ITSELF IS THE REALM)
-- **NO Floating Blob / NO Slime Object:** Do NOT put a hovering purple mass in the middle of the room. The **room, the broken roofline, the sky, and the light pouring in** create the void-astral feel.
-- **Writer Anchors (Drop-In):**
-  - *The Space Breaks Open:* Upstairs, half the rotting roof and far wall give way—or the broken window frames open straight onto an impossibly close, churning wall of heavy violet-black clouds and cold astral light pouring across the splintered floorboards.
-  - *Gritty Reality vs. Alien Light:* Every ordinary physical detail stays raw and tactile—peeling plaster, damp timber, rusted nails, dust hanging motionless in the slanted violet shafts—making the contrast between a decaying Japanese house and an alien violet sky feel vast, suffocating, and real. Where the floorboards rot and give way beneath him, the cold purple light feels heavy enough to drown in.
-
-## 4. THE ESCAPE REFLECTION (HARD FRAME-CUT BACK TO 2005)
-- **The Snap Back:** The instant Ira crashes out of the trees and hits the road edge, the realm atmosphere cuts cleanly like a spliced film reel.
-- **Writer Anchors (Drop-In):**
-  - *The Last Flash:* As he scrambles out past cracked glass or a wet roadside puddle, one last razor-sharp reflection of that **violet-lit cloud sky** flashes across the wet surface.
-  - *The Snap Back:* Before his second boot lands on gravel, the purple vanishes, city sound rushes back in, and the puddle flattens into dull, grainy **2005 sodium orange** from an ordinary streetlamp over damp asphalt.
+## ESCALATION CURVE (DULL REALISM → BRIGHT LUMINOUS REALM → HARD CUT)
+1. **Scenes 1–2 (Pass 1 — Dull 2005 Realism):** Low-contrast, grainy, washed-out sodium-orange Kanagawa night. Standard W-Raytracing v2.3 restraint.
+2. **Scene 4, Beat 1 — The Seam (Cedar Slope):** Night grain clears; wet 3D cedar trunks and damp roots gain unnatural clarity as the sky above begins brightening into cold indigo-violet. Ira stays grounded, looking down at his footing/flip phone, unaware of the scale shift.
+3. **Scene 4, Beat 2 — The Predatory Corridor (Deep Cedars):** Tall, evenly spaced 3D cedars backlit by rising luminous violet-blue volumetric haze and low ground mist. Massive unseen presence communicated through light occlusion across wet bark edges and heavy atmospheric depth—no creature reveal.
+4. **Scene 5, Beat 3 — The Upstairs Void (Leaning House Climax):** Full promotional brightness and realm-scale authority. Inside a weathered, collapsing 3D Japanese second floor (splintered wet timber, peeling plaster, rusted nails, exposed rafters), the torn roofline and blown-out frames open onto a vast, churning, hyper-luminous violet-indigo storm sky and volumetric astral light shafts pouring across the boards. Subtle, natural atmospheric depth and scale imply an overwhelming watching presence—never a literal face or skull in the clouds. Selective graphic/ink distortion seeps only into the extreme shadow edges and light flares to exaggerate the alien pressure right before the floor gives way.
+5. **Scene 5, Beat 4 — The Return Cut (Road-Edge Reflection):** Successive-contrast snap back to 2005 Earth. Wet rural asphalt under a lone dull sodium-orange streetlamp; a single roadside puddle or cracked glass catches one final sharp reflection of the violet sky before flattening into muddy orange night grain.
 
 ---
 
-## CIRCULATOR GUARDRAILS FOR WRITER (PASS 2 TRANSLATION)
-1. **Plain, Concrete Voice:** Keep Ira/Jonah's 17-year-old voice stripped of art-school jargon—use direct, grounded words (*violet clouds*, *purple-blue haze*, *cold light*, *rotting boards*, *wet bark*) so W-Raytracing v2.3's bare-noun velocity stays intact.
-2. **Focal-Peak Budget (Law 2):** Beats 1, 3, and 4 are Chapter 9's **three allotted optical focal peaks** (2–3 sentences of deeper atmospheric composition each). Keep the stalking and running beats lean and fast.
-3. **Hard Lorekeeper Lock:** Zero naming of the realm, zero mention of Miasma or Corvus-Gallow, zero explanation of how the sky or realm shift works.
+## WRITER TRANSLATION GUARDRAILS (PASS 2)
+1. **Plain, Concrete First-Person Voice:** Render the 3D physicality and bright violet light shift in Ira/Jonah's direct 17-year-old voice (wet bark, splintered pine, cold violet haze, pale boards)—never art-director jargon.
+2. **Subtle POV Pull-Back (Scene 5 Peak):** Keep Ira pragmatic and largely unaware of how bizarre the space has become while the camera briefly detaches half a step to register the eerie scale, light angle, and watched atmosphere around him—snapping violently back into tight first-person when the floorboards break.
+3. **Hard Lorekeeper Lock:** Zero naming of the realm, zero mention of Miasma or Corvus-Gallow, zero explanation of how the realm shift works.
